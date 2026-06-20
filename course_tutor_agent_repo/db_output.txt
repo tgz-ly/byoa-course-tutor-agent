@@ -1,0 +1,5 @@
+[SQLite] learning_profile
+{'username': 'liyuan', 'course_type': 'os', 'weakness_summary': '容易混淆进程与线程；英文术语 Process、Thread 不够熟悉。', 'learning_strategy': '先做概念对比，再给考试标准答法，并补充英文关键词。', 'updated_at': '2026-06-20 08:54:49'}
+
+[SQLite] learning_event
+{'id': 1, 'username': 'liyuan', 'course_type': 'os', 'observation': '用户本轮问题暴露困难：我能看懂进程和线程，但考试时写不出区别。', 'created_at': '2026-06-20 08:54:49'}

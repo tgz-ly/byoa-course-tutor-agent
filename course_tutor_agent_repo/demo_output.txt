@@ -1,0 +1,30 @@
+
+======================== DEMO 1 ========================
+[AGENT] 未检测到 API Key，进入本地演示模式。
+[OBSERVE] user=liyuan, course=os, question=process 是什么？请结合本地资料解释。
+[TOOL CALL] search_course_material({"course_type": "os", "query": "process 是什么？请结合本地资料解释。", "top_k": 2})
+[TOOL RESULT] {"ok": true, "query_terms": ["是什么", "请结合本", "地资料解", "process"], "results": [{"rank": 1, "match_score": 1, "content": "进程（Process）是程序的一次执行过程，是操作系统进行资源分配的基本单位。进程拥有独立地址空间，进程控制块 PCB 用于记录进程状态、优先级和资源信息。"}]}
+[TOOL CALL] get_learning_profile({"username": "liyuan", "course_type": "os"})
+[TOOL RESULT] {"ok": true, "username": "liyuan", "course_type": "os", "weakness_summary": "容易混淆进程与线程；英文术语 Process、Thread 不够熟悉。", "learning_strategy": "先做概念对比，再给考试标准答法，并补充英文关键词。", "updated_at": "2026-06-20 08:54:49"}
+[FINAL ANSWER]
+结论：进程（Process）是程序的一次执行过程，线程（Thread）是进程内部的执行单元。
+资料依据：进程（Process）是程序的一次执行过程，是操作系统进行资源分配的基本单位。进程拥有独立地址空间，进程控制块 PCB 用于记录进程状态、优先级和资源信息。
+个性化策略：先做概念对比，再给考试标准答法，并补充英文关键词。
+考试答法：进程是资源分配的基本单位；线程是 CPU 调度和执行的基本单位。
+小测：同一进程内的多个线程是否共享地址空间？
+
+======================== DEMO 2 ========================
+[AGENT] 未检测到 API Key，进入本地演示模式。
+[OBSERVE] user=liyuan, course=os, question=我能看懂进程和线程，但考试时写不出区别。
+[TOOL CALL] search_course_material({"course_type": "os", "query": "我能看懂进程和线程，但考试时写不出区别。", "top_k": 2})
+[TOOL RESULT] {"ok": true, "query_terms": ["进程", "线程", "我能看懂", "进程和线", "但考试时", "写不出区"], "results": [{"rank": 1, "match_score": 6, "content": "进程与线程的核心区别：进程强调资源分配和地址空间隔离；线程强调执行和调度。进程切换通常比线程切换开销更大。"}, {"rank": 2, "match_score": 4, "content": "进程（Process）是程序的一次执行过程，是操作系统进行资源分配的基本单位。进程拥有独立地址空间，进程控制块 PCB 用于记录进程状态、优先级和资源信息。"}]}
+[TOOL CALL] get_learning_profile({"username": "liyuan", "course_type": "os"})
+[TOOL RESULT] {"ok": true, "username": "liyuan", "course_type": "os", "weakness_summary": "容易混淆进程与线程；英文术语 Process、Thread 不够熟悉。", "learning_strategy": "先做概念对比，再给考试标准答法，并补充英文关键词。", "updated_at": "2026-06-20 08:54:49"}
+[TOOL CALL] record_learning_event({"username": "liyuan", "course_type": "os", "observation": "用户本轮问题暴露困难：我能看懂进程和线程，但考试时写不出区别。"})
+[TOOL RESULT] {"ok": true, "event_id": 1, "message": "学习观察已记录"}
+[FINAL ANSWER]
+结论：进程（Process）是程序的一次执行过程，线程（Thread）是进程内部的执行单元。
+资料依据：进程与线程的核心区别：进程强调资源分配和地址空间隔离；线程强调执行和调度。进程切换通常比线程切换开销更大。
+个性化策略：先做概念对比，再给考试标准答法，并补充英文关键词。
+考试答法：进程是资源分配的基本单位；线程是 CPU 调度和执行的基本单位。
+小测：同一进程内的多个线程是否共享地址空间？
